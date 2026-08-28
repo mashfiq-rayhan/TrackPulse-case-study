@@ -296,7 +296,6 @@ Suggested reading order for reviewers: **README → architecture SVGs → result
 - Email: mashfiq.rayhan.ovi@gmail.com
 - GitHub: [github.com/mashfiq-rayhan](https://github.com/mashfiq-rayhan)
 - LinkedIn: [linkedin.com/in/mashfiq-rayhan](https://www.linkedin.com/in/mashfiq-rayhan/)
-- Upwork: [profile](https://www.upwork.com/freelancers/~01d4a26290cd1411b6)
 
 ---
 
