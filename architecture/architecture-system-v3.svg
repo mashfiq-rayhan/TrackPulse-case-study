@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 700" width="1100" height="700">
+  <defs>
+    <marker id="arrow3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#94a3b8"/>
+    </marker>
+    <filter id="sh3" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1100" height="700" fill="url(#bg3)"/>
+
+  <text x="550" y="38" text-anchor="middle" font-family="system-ui,Segoe UI,sans-serif" font-size="22" font-weight="700" fill="#f1f5f9">TrackPulse v3 — System Architecture</text>
+  <text x="550" y="60" text-anchor="middle" font-family="system-ui,Segoe UI,sans-serif" font-size="13" fill="#94a3b8">Next.js 16 · Gemini 2.5 Flash · NDJSON streaming · No local GPU / Redis</text>
+
+  <g filter="url(#sh3)">
+    <rect x="60" y="100" width="240" height="160" rx="12" fill="#111827" stroke="#3b82f6" stroke-width="2"/>
+  </g>
+  <text x="180" y="130" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#60a5fa">Browser</text>
+  <text x="180" y="155" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#e2e8f0">UploadZone · ZIP drop</text>
+  <text x="180" y="175" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#e2e8f0">useAnalysis hook</text>
+  <text x="180" y="195" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#94a3b8">NDJSON stream reader</text>
+  <text x="180" y="215" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#94a3b8">TrackCard live updates</text>
+  <text x="180" y="235" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#94a3b8">ProgressBar · timers</text>
+
+  <g filter="url(#sh3)">
+    <rect x="380" y="100" width="280" height="160" rx="12" fill="#111827" stroke="#a78bfa" stroke-width="2"/>
+  </g>
+  <text x="520" y="130" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#c4b5fd">Next.js API Route</text>
+  <text x="520" y="152" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#e2e8f0">POST /api/analyze</text>
+  <text x="520" y="172" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#94a3b8">JSZip · in-memory extract</text>
+  <text x="520" y="192" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#94a3b8">Filter .wav (ignore non-WAV)</text>
+  <text x="520" y="212" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#94a3b8">ReadableStream · NDJSON</text>
+  <text x="520" y="232" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#94a3b8">maxDuration = 300s</text>
+
+  <g filter="url(#sh3)">
+    <rect x="740" y="100" width="300" height="160" rx="12" fill="#111827" stroke="#34d399" stroke-width="2"/>
+  </g>
+  <text x="890" y="130" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#6ee7b7">Google Gemini 2.5 Flash</text>
+  <text x="890" y="155" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#e2e8f0">Multimodal audio understanding</text>
+  <text x="890" y="175" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#94a3b8">WAV as inlineData (base64)</text>
+  <text x="890" y="195" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#94a3b8">JSON responseMimeType</text>
+  <text x="890" y="215" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#94a3b8">Retry on 429 / 500 / 503</text>
+  <text x="890" y="235" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#94a3b8">GEMINI_API_KEY</text>
+
+  <line x1="300" y1="180" x2="380" y2="180" stroke="#64748b" stroke-width="2" marker-end="url(#arrow3)"/>
+  <text x="340" y="168" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">FormData</text>
+  <line x1="660" y1="180" x2="740" y2="180" stroke="#64748b" stroke-width="2" marker-end="url(#arrow3)"/>
+  <text x="700" y="168" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">per track</text>
+
+  <g filter="url(#sh3)">
+    <rect x="60" y="300" width="980" height="120" rx="12" fill="#0f172a" stroke="#1e293b"/>
+  </g>
+  <text x="80" y="328" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#f1f5f9">NDJSON stream events</text>
+
+  <rect x="80" y="345" width="150" height="50" rx="8" fill="#172554" stroke="#3b82f6"/>
+  <text x="155" y="367" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#93c5fd">start</text>
+  <text x="155" y="385" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">total + filenames</text>
+
+  <rect x="250" y="345" width="150" height="50" rx="8" fill="#2e1065" stroke="#a78bfa"/>
+  <text x="325" y="367" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#c4b5fd">progress</text>
+  <text x="325" y="385" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">index · processing</text>
+
+  <rect x="420" y="345" width="150" height="50" rx="8" fill="#064e3b" stroke="#34d399"/>
+  <text x="495" y="367" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#6ee7b7">result</text>
+  <text x="495" y="385" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">TrackResult JSON</text>
+
+  <rect x="590" y="345" width="150" height="50" rx="8" fill="#450a0a" stroke="#f87171"/>
+  <text x="665" y="367" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#fca5a5">error</text>
+  <text x="665" y="385" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">message</text>
+
+  <rect x="760" y="345" width="150" height="50" rx="8" fill="#1e293b" stroke="#64748b"/>
+  <text x="835" y="367" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#cbd5e1">done</text>
+  <text x="835" y="385" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#94a3b8">all tracks finished</text>
+
+  <g filter="url(#sh3)">
+    <rect x="60" y="450" width="980" height="140" rx="12" fill="#0f172a" stroke="#1e293b"/>
+  </g>
+  <text x="80" y="478" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#f1f5f9">Request lifecycle</text>
+
+  <rect x="80" y="495" width="160" height="70" rx="8" fill="#172554" stroke="#3b82f6"/>
+  <text x="160" y="520" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#93c5fd">1. Upload</text>
+  <text x="160" y="540" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#94a3b8">ZIP → FormData</text>
+
+  <line x1="240" y1="530" x2="280" y2="530" stroke="#64748b" stroke-width="2" marker-end="url(#arrow3)"/>
+
+  <rect x="280" y="495" width="160" height="70" rx="8" fill="#2e1065" stroke="#a78bfa"/>
+  <text x="360" y="520" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#c4b5fd">2. Extract</text>
+  <text x="360" y="540" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#94a3b8">JSZip · .wav only</text>
+
+  <line x1="440" y1="530" x2="480" y2="530" stroke="#64748b" stroke-width="2" marker-end="url(#arrow3)"/>
+
+  <rect x="480" y="495" width="200" height="70" rx="8" fill="#064e3b" stroke="#34d399"/>
+  <text x="580" y="520" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#6ee7b7">3. Analyze (Gemini)</text>
+  <text x="580" y="540" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#94a3b8">vocal · lang · explicit</text>
+
+  <line x1="680" y1="530" x2="720" y2="530" stroke="#64748b" stroke-width="2" marker-end="url(#arrow3)"/>
+
+  <rect x="720" y="495" width="160" height="70" rx="8" fill="#431407" stroke="#f59e0b"/>
+  <text x="800" y="520" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#fbbf24">4. Stream</text>
+  <text x="800" y="540" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#94a3b8">result lines live</text>
+
+  <line x1="880" y1="530" x2="920" y2="530" stroke="#64748b" stroke-width="2" marker-end="url(#arrow3)"/>
+
+  <rect x="920" y="495" width="100" height="70" rx="8" fill="#1e293b" stroke="#64748b"/>
+  <text x="970" y="530" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#cbd5e1">5. UI</text>
+
+  <text x="550" y="630" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#cbd5e1">vs v1/v2: single Next.js app · no Redis · no Demucs/Whisper workers · one Gemini call per track</text>
+  <text x="550" y="655" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#64748b">Simpler ops · multimodal accuracy · requires Gemini API key · sequential track processing in route</text>
+</svg>
