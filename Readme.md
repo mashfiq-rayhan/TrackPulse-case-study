@@ -1,5 +1,7 @@
 # TrackPulse — Case Study
 
+**Live:** [https://trackpulse-ai.vercel.app](https://trackpulse-ai.vercel.app/)
+
 **AI-powered audio intelligence** that classifies **vocal vs. instrumental** content, detects **language**, and flags **explicit words** in WAV tracks — delivered with live per-track feedback.
 
 This case study covers three shipped versions of the same product:
